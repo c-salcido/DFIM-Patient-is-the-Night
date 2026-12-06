@@ -46,4 +46,11 @@ public class ParallaxBackground : MonoBehaviour
             layer.Move(delta);
         }
     }
+
+    void OnDestroy()
+    {
+        // The parallax camera survives scene changes, so stop it calling into this background once it's gone
+        if (parallaxCamera != null)
+            parallaxCamera.onCameraTranslate -= Move;
+    }
 }

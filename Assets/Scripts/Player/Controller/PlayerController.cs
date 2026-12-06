@@ -160,7 +160,8 @@ public class PlayerController : MonoBehaviour
     // Input is read every frame (so no key press is missed); physics happens in FixedUpdate.
     private void Update()
     {
-        if (Model.IsDead || !Model.ControlEnabled)
+        // Paused counts the same as having no control, so nothing pressed during the pause carries over
+        if (pauseScreen.IsPaused || Model.IsDead || !Model.ControlEnabled)
         {
             input.Clear();
             Model.HorizontalInput = 0f;

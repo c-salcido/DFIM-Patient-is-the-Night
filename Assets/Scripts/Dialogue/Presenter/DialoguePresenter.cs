@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 // PRESENTER - the go-between for the dialogue model and the dialogue box (view).
 // Triggers (DialogueInstance) and the "next" button talk to this; it updates the model,
@@ -50,7 +51,13 @@ public class DialoguePresenter : MonoBehaviour
         view.PlayVoice(dialogue.audio);
 
         if(!wasOpen)
+        {
             DialogueStarted?.Invoke();
+            openedOnFrame = Time.frameCount;
+            // If the "next" button is selected, Enter would also click it and skip two lines at once
+            if (EventSystem.current != null)
+                EventSystem.current.SetSelectedGameObject(null);
+        }
 
         DisplayNextSentence();
 
@@ -76,5 +83,25 @@ public class DialoguePresenter : MonoBehaviour
         model.End();
         view.Hide();
         DialogueEnded?.Invoke();
+    }
+
+    private int openedOnFrame = -1;
+
+    private void Update()
+    {
+        if (!model.IsActive || pauseScreen.IsPaused)
+            return;
+
+        // Ignore the frame the dialogue opened on, so the key press that started it doesn't also skip the first line
+        if (Time.frameCount == openedOnFrame)
+            return;
+
+        if (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter))
+        {
+            if (view.IsTyping)
+                view.FinishTyping();
+            else
+                DisplayNextSentence();
+        }
     }
 }

@@ -39,11 +39,23 @@ public class DialogueView : MonoBehaviour
         if (clip != null && voiceSource != null)
             voiceSource.PlayOneShot(clip);
     }
+    
+    private string currentSentence;
+
+    public bool IsTyping => typingRoutine != null;
 
     public void TypeSentence(string sentence)
     {
         StopTyping();
+        currentSentence = sentence;
         typingRoutine = StartCoroutine(TypeRoutine(sentence));
+    }
+
+    // Skips the typewriter effect and shows the whole line at once
+    public void FinishTyping()
+    {
+        StopTyping();
+        bodyText.text = currentSentence;
     }
 
     // Reveals one letter per frame, same as before.
