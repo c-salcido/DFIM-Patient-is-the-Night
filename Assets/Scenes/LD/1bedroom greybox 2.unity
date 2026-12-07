@@ -551,7 +551,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: I hope you're right
+  m_text: I hope you're right. Bye for now!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5596a601533bf47cf9faeedee70298e5, type: 2}
   m_sharedMaterial: {fileID: 5572442272612439422, guid: 5596a601533bf47cf9faeedee70298e5, type: 2}
@@ -188955,7 +188955,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6458879874520779874, guid: 5a3222f7ae2274f0db6b410e9cac0067, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 76.79123
+      value: 77.076225
       objectReference: {fileID: 0}
     - target: {fileID: 6713095517646931325, guid: 5a3222f7ae2274f0db6b410e9cac0067, type: 3}
       propertyPath: m_LocalPosition.x
