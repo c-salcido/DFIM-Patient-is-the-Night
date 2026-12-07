@@ -5659,7 +5659,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.78431374}
+  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.95686275}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -31543,7 +31543,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.78431374}
+  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.95686275}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -113101,7 +113101,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.78431374}
+  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.95686275}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -114593,7 +114593,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.78431374}
+  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.95686275}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -188701,7 +188701,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.78431374}
+  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.95686275}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -189004,6 +189004,10 @@ PrefabInstance:
     - target: {fileID: 7849754180167967719, guid: 5a3222f7ae2274f0db6b410e9cac0067, type: 3}
       propertyPath: m_Priority
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7849754180167967719, guid: 5a3222f7ae2274f0db6b410e9cac0067, type: 3}
+      propertyPath: m_Lens.OrthographicSize
+      value: 6.2
       objectReference: {fileID: 0}
     - target: {fileID: 9187560450033001312, guid: 5a3222f7ae2274f0db6b410e9cac0067, type: 3}
       propertyPath: m_Size.x
@@ -189837,7 +189841,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.78431374}
+  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.95686275}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -191769,7 +191773,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.78431374}
+  m_Color: {r: 0.0627451, g: 0.0627451, b: 0.09411765, a: 0.95686275}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -195003,7 +195007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5370387718444634583, guid: 76092bc81e0294a35a9f918e26d78f1f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 15.447422
+      value: 15.591423
       objectReference: {fileID: 0}
     - target: {fileID: 5375580306375110950, guid: 76092bc81e0294a35a9f918e26d78f1f, type: 3}
       propertyPath: m_Lens.OrthographicSize
