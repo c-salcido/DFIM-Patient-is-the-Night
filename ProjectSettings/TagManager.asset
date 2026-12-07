@@ -57,3 +57,6 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: moon
+    uniqueID: 8413307
+    locked: 0
