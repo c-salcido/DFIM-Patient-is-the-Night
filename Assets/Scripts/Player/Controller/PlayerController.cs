@@ -13,7 +13,6 @@ public class PlayerController : MonoBehaviour
 {
     [Header("References")]
     [SerializeField] private PlayerView view;
-    [SerializeField] private PlayerAttack attack;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private Transform wallCheck;
     [Tooltip("Layers that count as floor/walls. Trigger colliders are always ignored.")]
@@ -125,7 +124,6 @@ public class PlayerController : MonoBehaviour
         Model.Died += HandleDied;
 
         if (view == null) view = GetComponent<PlayerView>();
-        if (attack == null) attack = GetComponent<PlayerAttack>();
         if (view != null) view.Bind(Model);
 
         respawnPosition = transform.position;
@@ -173,14 +171,6 @@ public class PlayerController : MonoBehaviour
 
         if (input.JumpPressed) jumpPressedTime = Time.time;
         if (input.DashPressed) dashRequested = true;
-
-        if (attack != null)
-        {
-            if (input.AttackPressed && attack.TryStartMelee())
-                Model.NotifyMeleeAttack();
-            if (input.ThrowPressed)
-                attack.ThrowWeapon();
-        }
     }
 
     private void FixedUpdate()
@@ -355,7 +345,7 @@ public class PlayerController : MonoBehaviour
             SetFacing(false);
     }
 
-    // The facing direction is part of the physical body (it moves the wall/attack checks),
+    // The facing direction is part of the physical body (it moves the wall check),
     // so the controller owns it, not the view.
     private void SetFacing(bool faceRight)
     {

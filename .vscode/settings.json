@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "DFIM Patient is the Night.sln"
+    "dotnet.defaultSolution": "DFIM-Patient-is-the-Night.sln"
 }

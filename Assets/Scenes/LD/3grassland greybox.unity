@@ -2396,11 +2396,11 @@ PrefabInstance:
     - target: {fileID: 7612570071681614173, guid: 743151898799146c3a3571d32d4344dc, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1139987441}
+      objectReference: {fileID: 1139987443}
     - target: {fileID: 7612570071681614173, guid: 743151898799146c3a3571d32d4344dc, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1139987443}
     - target: {fileID: 7612570071681614173, guid: 743151898799146c3a3571d32d4344dc, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
@@ -2431,11 +2431,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7612570071681614173, guid: 743151898799146c3a3571d32d4344dc, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Play
+      value: PlayEnding
       objectReference: {fileID: 0}
     - target: {fileID: 7612570071681614173, guid: 743151898799146c3a3571d32d4344dc, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: Play
+      value: PlayEnding
       objectReference: {fileID: 0}
     - target: {fileID: 7612570071681614173, guid: 743151898799146c3a3571d32d4344dc, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
@@ -2451,11 +2451,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7612570071681614173, guid: 743151898799146c3a3571d32d4344dc, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: UnityEngine.Playables.PlayableDirector, UnityEngine
+      value: EndingSequence, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7612570071681614173, guid: 743151898799146c3a3571d32d4344dc, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: UnityEngine.Playables.PlayableDirector, UnityEngine
+      value: EndingSequence, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 7612570071681614173, guid: 743151898799146c3a3571d32d4344dc, type: 3}
       propertyPath: onTriggerEnter.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
@@ -30803,7 +30803,7 @@ Transform:
   m_GameObject: {fileID: 498235442}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 125.416954, y: 0, z: 0}
+  m_LocalPosition: {x: 125.4, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -134213,6 +134213,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1139987442}
   - component: {fileID: 1139987441}
+  - component: {fileID: 1139987443}
   m_Layer: 0
   m_Name: Cine 4
   m_TagString: Untagged
@@ -134263,6 +134264,21 @@ Transform:
   - {fileID: 1538126741}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1139987443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1139987440}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c03cf7aa7bd466d47b25f2ca8a856ffc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  endingCinematic: {fileID: 1139987441}
+  mainMenuSceneIndex: 0
+  delayBeforeMenu: 1.5
 --- !u!1 &1174393642
 GameObject:
   m_ObjectHideFlags: 3
@@ -135192,7 +135208,7 @@ Transform:
   m_GameObject: {fileID: 1181397913}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 491.12543, y: -138.2, z: 1}
+  m_LocalPosition: {x: 491.1, y: -138.2, z: 1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -178679,11 +178695,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3619397526070529470, guid: 76092bc81e0294a35a9f918e26d78f1f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 310.46725
+      value: 310.439
       objectReference: {fileID: 0}
     - target: {fileID: 3619397526070529470, guid: 76092bc81e0294a35a9f918e26d78f1f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -117.390724
+      value: -117.39054
       objectReference: {fileID: 0}
     - target: {fileID: 3619397526070529470, guid: 76092bc81e0294a35a9f918e26d78f1f, type: 3}
       propertyPath: m_LocalPosition.z
