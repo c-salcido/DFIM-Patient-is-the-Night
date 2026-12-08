@@ -4801,7 +4801,7 @@ MonoBehaviour:
   m_Intensity: 1.73
   m_LightVolumeIntensity: 1
   m_LightVolumeIntensityEnabled: 0
-  m_ApplyToSortingLayers: 6d15e3f7271bb956
+  m_ApplyToSortingLayers: 6d15e3f7271bb956816983d1
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -4815,8 +4815,8 @@ MonoBehaviour:
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
   m_LocalBounds:
-    m_Center: {x: 10.52345, y: -3.9215, z: 0}
-    m_Extent: {x: 14.53095, y: 4.334, z: 0}
+    m_Center: {x: 8.3087, y: -1.2918499, z: 0}
+    m_Extent: {x: 16.7457, y: 6.9636497, z: 0}
   m_PointLightInnerAngle: 360
   m_PointLightOuterAngle: 360
   m_PointLightInnerRadius: 0
@@ -4827,12 +4827,12 @@ MonoBehaviour:
   m_ShapeLightFalloffSize: 2.89
   m_ShapeLightFalloffOffset: {x: 0, y: 0}
   m_ShapePath:
-  - {x: -1.1182556, y: -3.0195541, z: 0}
+  - {x: -5.549469, y: -2.5812988, z: 0}
   - {x: 13.546356, y: -5.1328583, z: 0.00000094249845}
   - {x: 21.759338, y: -5.3675003, z: 0.00000094249845}
   - {x: 22.165436, y: -4.1094894, z: 0}
   - {x: 14.085449, y: -4.437813, z: 0}
-  - {x: -1.0837097, y: -2.476143, z: 0}
+  - {x: -5.32016, y: 2.7828827, z: 0}
 --- !u!1 &467539013
 GameObject:
   m_ObjectHideFlags: 0
@@ -33036,8 +33036,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 1454971687
-  m_SortingLayer: -2
+  m_SortingLayerID: -136112787
+  m_SortingLayer: -3
   m_SortingOrder: 0
   m_Sprite: {fileID: 455611096, guid: 76186853cb422424ba66592d6d2a20fc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -182850,8 +182850,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -779916927
+  m_SortingLayer: -1
   m_SortingOrder: 1
   m_Sprite: {fileID: 183768064, guid: 76186853cb422424ba66592d6d2a20fc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
